@@ -64,4 +64,4 @@ Example input and output: [`examples/sample_rfq.txt`](examples/sample_rfq.txt) a
 
 n8n (webhook, Code nodes, Data Tables, Excel output), an LLM step for non-standard layouts, JavaScript tests. Built with AI coding agents that I directed and checked; testing and fixes are my responsibility.
 
-**Nikola Karanovic** · AI automation and AI builder · Novi Sad, Serbia (CET) · [LinkedIn](https://www.linkedin.com/in/nikola-karanovic-ai/)
+**Nikola K** · AI automation and AI builder · Novi Sad, Serbia (CET) · [LinkedIn](https://www.linkedin.com/in/nikola-karanovic-ai/)
