@@ -1,0 +1,14 @@
+REQUEST FOR QUOTATION
+RFQ No: RFQ-2026-0417
+Date: 2026-10-08
+Customer: (synthetic sample)
+Delivery to: (synthetic sample)
+
+Item  Product Code    Description                   Qty   Unit
+1     CB-1P-16C       Circuit breaker 1P 16A C-curve 40   PCS
+2     CB-3P-32C       MCB 3 pole 32A                 6    PCS
+3     cab-nym-3x2.5   NYM cable 3x2.5                250  M
+4     LED-PNL-600-40  LED panel 600x600 40W          24   PCS
+5     CND-PVC-20      PVC conduit 20mm, 3m lengths   50   PCS
+6     DIN-RAIL-1M     DIN rail 35mm 1m               20   PCS
+7     CAB-NYM-5X2.5   NYM cable 5x2.5                120  M

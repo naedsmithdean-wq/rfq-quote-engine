@@ -1,0 +1,9 @@
+line,rfq_code,qty,unit,unit_price,line_total,status,note
+1,CB-1P-16C,40,PCS,4.35,174.00,OK,
+2,CB-3P-32C,6,PCS,18.90,113.40,OK,
+3,cab-nym-3x2.5,250,M,1.38,345.00,OK,matched after normalising case/spacing
+4,LED-PNL-600-40,24,PCS,21.50,516.00,OK,
+5,CND-PVC-20,50,PCS,1.95,97.50,OK,
+6,DIN-RAIL-1M,20,PCS,2.60,52.00,OK,
+7,CAB-NYM-5X2.5,120,M,2.21,265.20,OK,
+TOTAL,,,,,1563.10,COMPLETE,GBP; draft for a person to approve

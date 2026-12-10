@@ -6,7 +6,7 @@ A sales desk gets requests for quotation (RFQs) as PDFs and retypes every line b
 
 **Demo video (74 s):** [media/demo_74s.mp4](media/demo_74s.mp4)
 
-> Own demo build on synthetic sample documents, not client work. The workflow itself is not published in this repository; this is a case study with screenshots, the demo video and test results.
+> Own demo build on synthetic sample documents, not client work. The full workflow is not published here; this repository holds a case study, the demo video, test results and one small piece of the code (the AI output guard) with its tests.
 
 ## How it works
 
@@ -41,6 +41,18 @@ Rules the workflow keeps:
 - **Review:** several rounds by separate AI reviewers that attacked the code with their own inputs; every defect found was fixed and turned into a test.
 
 ![Tests](media/tests.png)
+
+## Code sample: the AI output guard
+
+The AI step is only allowed to read lines from the RFQ. [`src/validate_ai_lines.js`](src/validate_ai_lines.js) checks every AI answer before it is used: valid JSON, a positive numeric quantity, a description, a confidence score. Any price the AI returns is dropped and flagged, and any broken answer stops the run with a clear error instead of producing a wrong quote.
+
+```
+node tests/validate_ai_lines.test.js
+```
+
+12 tests, no dependencies. A deliberately broken copy of the guard (accepting a zero quantity) fails them.
+
+Example input and output: [`examples/sample_rfq.txt`](examples/sample_rfq.txt) and [`examples/sample_quote_draft.csv`](examples/sample_quote_draft.csv).
 
 ## Limits
 
