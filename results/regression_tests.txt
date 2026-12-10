@@ -1,0 +1,26 @@
+Regression test output (rule-based version, synthetic data)
+
+PASS clean RFQ 7/7 COMPLETE 1563.10
+PASS edge RFQ 1 OK + 8 REVIEW, 11.50
+PASS invoice rejected
+PASS decimal comma 12,5 M -> OK 11.50
+PASS expired ISO date -> REVIEW
+PASS ISO datetime from Data Table -> OK
+PASS empty catalogue -> REVIEW
+PASS K1 thousands comma 1,000 M -> REVIEW
+PASS K2 thousands dot 1.000 M -> REVIEW
+PASS K3 1,000,000 M -> REVIEW (not lost as unparsed only)
+PASS K4 fractional 2.5 PCS -> REVIEW
+PASS K5 blank currency -> REVIEW
+PASS K6 USD price in GBP quote -> REVIEW
+PASS K7 non-ISO date 31/12/2025 -> REVIEW
+PASS K8 price 0.925 x 1000 M = 925.00 exactly
+PASS K9 25-page PDF read 20 -> rejected, nothing priced
+PASS K10 impossible date 2099-02-31 -> REVIEW
+PASS K11 impossible date 2099-99-99 -> REVIEW
+PASS K12 price 1e-7 (exponent) -> REVIEW
+PASS K13 price string "4.35" still OK
+PASS K14 unknown unit PK, qty 2.5 -> REVIEW
+PASS K15 non-midnight timestamp 2099-12-31T10:00:00Z -> REVIEW
+
+current code: 22/22 passed
